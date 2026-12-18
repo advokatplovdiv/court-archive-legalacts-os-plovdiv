@@ -5,8 +5,8 @@
  "n": 1,
  "misses": 0,
  "done_tasks": [],
- "pause_until": 0,
- "cycle_reqs": 1264,
+ "pause_until": 1797622574.4068754,
+ "cycle_reqs": 1400,
  "disc": 0,
  "blocked_runs": 0,
  "gapq": [
@@ -54,9 +54,9 @@
     "acts": 121
    },
    "2012": {
-    "probed": 338,
-    "found_cases": 10,
-    "acts": 10
+    "probed": 383,
+    "found_cases": 13,
+    "acts": 13
    }
   }
  },
@@ -5166,5 +5166,5 @@
    1053
   ]
  ],
- "gi": 338
+ "gi": 383
 }
