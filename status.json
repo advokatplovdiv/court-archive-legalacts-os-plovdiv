@@ -1,6 +1,6 @@
 {
  "repo": "advokatplovdiv/court-archive-legalacts-os-plovdiv",
- "updated": "2026-12-19 03:45 UTC",
+ "updated": "2026-12-19 03:48 UTC",
  "tasks": [
   {
    "court": "os_plovdiv",
@@ -8,9 +8,9 @@
    "phase": 1,
    "years": "2019-2010",
    "state": "върви",
-   "at": "2011 вид 05 № 2801",
-   "decisions": 20368,
-   "other": 12835
+   "at": "2011 вид 05 № 2835",
+   "decisions": 20379,
+   "other": 12843
   }
  ]
 }
