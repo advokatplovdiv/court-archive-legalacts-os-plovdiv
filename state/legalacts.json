@@ -2,13 +2,13 @@
  "task": 1,
  "year_i": 0,
  "kind_i": 0,
- "n": 882,
+ "n": 1079,
  "misses": 1,
  "done_tasks": [
   "os_plovdiv"
  ],
  "pause_until": 0,
- "cycle_reqs": 487,
+ "cycle_reqs": 1105,
  "disc": 1,
  "blocked_runs": 0,
  "gapq": [],
