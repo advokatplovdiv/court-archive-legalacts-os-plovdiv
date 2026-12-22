@@ -7,8 +7,8 @@
  "done_tasks": [
   "os_plovdiv"
  ],
- "pause_until": 0,
- "cycle_reqs": 1366,
+ "pause_until": 1797904828.5239658,
+ "cycle_reqs": 1400,
  "disc": 0,
  "blocked_runs": 0,
  "gapq": [
@@ -73,9 +73,9 @@
   },
   "os_veliko_tarnovo": {
    "2014": {
-    "probed": 175,
-    "found_cases": 3,
-    "acts": 3
+    "probed": 187,
+    "found_cases": 4,
+    "acts": 4
    }
   }
  },
@@ -1117,5 +1117,5 @@
    1240
   ]
  ],
- "gi": 175
+ "gi": 187
 }
