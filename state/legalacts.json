@@ -7,8 +7,8 @@
  "done_tasks": [
   "os_plovdiv"
  ],
- "pause_until": 1798024564.0223637,
- "cycle_reqs": 1400,
+ "pause_until": 0,
+ "cycle_reqs": 387,
  "disc": 0,
  "blocked_runs": 0,
  "gapq": [
@@ -93,9 +93,9 @@
     "acts": 8
    },
    "2010": {
-    "probed": 137,
-    "found_cases": 7,
-    "acts": 7
+    "probed": 263,
+    "found_cases": 9,
+    "acts": 9
    }
   }
  },
@@ -1965,5 +1965,5 @@
    1416
   ]
  ],
- "gi": 137
+ "gi": 263
 }
