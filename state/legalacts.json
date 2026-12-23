@@ -7,16 +7,11 @@
  "done_tasks": [
   "os_plovdiv"
  ],
- "pause_until": 1798042768.2570124,
- "cycle_reqs": 1400,
+ "pause_until": 0,
+ "cycle_reqs": 1074,
  "disc": 0,
  "blocked_runs": 0,
- "gapq": [
-  [
-   1,
-   2011
-  ]
- ],
+ "gapq": [],
  "gapv": 1,
  "gapstats": {
   "os_plovdiv": {
@@ -88,7 +83,7 @@
     "acts": 24
    },
    "2011": {
-    "probed": 366,
+    "probed": 724,
     "found_cases": 8,
     "acts": 8
    },
