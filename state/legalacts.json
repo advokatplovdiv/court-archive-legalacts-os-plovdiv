@@ -7,11 +7,16 @@
  "done_tasks": [
   "os_plovdiv"
  ],
- "pause_until": 0,
- "cycle_reqs": 1215,
+ "pause_until": 1798042768.2570124,
+ "cycle_reqs": 1400,
  "disc": 0,
  "blocked_runs": 0,
- "gapq": [],
+ "gapq": [
+  [
+   1,
+   2011
+  ]
+ ],
  "gapv": 1,
  "gapstats": {
   "os_plovdiv": {
@@ -116,5 +121,5 @@
    "09"
   ]
  ],
- "vi": 3
+ "vi": 4
 }
