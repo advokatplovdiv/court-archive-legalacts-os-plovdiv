@@ -7,15 +7,11 @@
  "done_tasks": [
   "os_plovdiv"
  ],
- "pause_until": 1798030589.9210389,
- "cycle_reqs": 1400,
+ "pause_until": 0,
+ "cycle_reqs": 759,
  "disc": 0,
  "blocked_runs": 0,
  "gapq": [
-  [
-   1,
-   2014
-  ],
   [
    1,
    2013
@@ -81,7 +77,7 @@
   },
   "os_veliko_tarnovo": {
    "2014": {
-    "probed": 259,
+    "probed": 512,
     "found_cases": 6,
     "acts": 6
    },
