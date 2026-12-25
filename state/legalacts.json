@@ -2,14 +2,14 @@
  "task": 2,
  "year_i": 4,
  "kind_i": 0,
- "n": 880,
- "misses": 0,
+ "n": 960,
+ "misses": 1,
  "done_tasks": [
   "os_plovdiv",
   "os_veliko_tarnovo"
  ],
  "pause_until": 0,
- "cycle_reqs": 488,
+ "cycle_reqs": 1077,
  "disc": 1,
  "blocked_runs": 0,
  "gapq": [],
