@@ -9,10 +9,27 @@
   "os_veliko_tarnovo"
  ],
  "pause_until": 0,
- "cycle_reqs": 353,
+ "cycle_reqs": 928,
  "disc": 0,
  "blocked_runs": 0,
- "gapq": [],
+ "gapq": [
+  [
+   2,
+   2013
+  ],
+  [
+   2,
+   2012
+  ],
+  [
+   2,
+   2011
+  ],
+  [
+   2,
+   2010
+  ]
+ ],
  "gapv": 1,
  "gapstats": {
   "os_plovdiv": {
@@ -96,7 +113,7 @@
   },
   "os_blagoevgrad": {
    "2014": {
-    "probed": 5,
+    "probed": 10,
     "found_cases": 0,
     "acts": 0
    },
@@ -121,5 +138,28 @@
     "acts": 0
    }
   }
- }
+ },
+ "vlist": [
+  [
+   2014,
+   "09"
+  ],
+  [
+   2013,
+   "09"
+  ],
+  [
+   2012,
+   "09"
+  ],
+  [
+   2011,
+   "09"
+  ],
+  [
+   2010,
+   "09"
+  ]
+ ],
+ "vi": 5
 }
