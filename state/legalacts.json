@@ -9,14 +9,10 @@
   "os_veliko_tarnovo"
  ],
  "pause_until": 0,
- "cycle_reqs": 931,
+ "cycle_reqs": 943,
  "disc": 0,
  "blocked_runs": 0,
  "gapq": [
-  [
-   2,
-   2012
-  ],
   [
    2,
    2011
@@ -119,7 +115,7 @@
     "acts": 0
    },
    "2012": {
-    "probed": 4,
+    "probed": 8,
     "found_cases": 0,
     "acts": 0
    },
