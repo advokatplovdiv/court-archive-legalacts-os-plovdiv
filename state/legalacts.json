@@ -10,15 +10,10 @@
   "os_blagoevgrad"
  ],
  "pause_until": 0,
- "cycle_reqs": 566,
+ "cycle_reqs": 826,
  "disc": 0,
  "blocked_runs": 0,
- "gapq": [
-  [
-   3,
-   2014
-  ]
- ],
+ "gapq": [],
  "gapv": 1,
  "gapstats": {
   "os_plovdiv": {
@@ -125,6 +120,13 @@
     "probed": 8,
     "found_cases": 0,
     "acts": 0
+   }
+  },
+  "os_kyustendil": {
+   "2014": {
+    "probed": 83,
+    "found_cases": 9,
+    "acts": 13
    }
   }
  }
