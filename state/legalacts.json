@@ -9,15 +9,10 @@
   "os_veliko_tarnovo"
  ],
  "pause_until": 0,
- "cycle_reqs": 341,
+ "cycle_reqs": 353,
  "disc": 0,
  "blocked_runs": 0,
- "gapq": [
-  [
-   2,
-   2010
-  ]
- ],
+ "gapq": [],
  "gapv": 1,
  "gapstats": {
   "os_plovdiv": {
@@ -117,6 +112,11 @@
    },
    "2011": {
     "probed": 2,
+    "found_cases": 0,
+    "acts": 0
+   },
+   "2010": {
+    "probed": 4,
     "found_cases": 0,
     "acts": 0
    }
