@@ -2,8 +2,8 @@
  "task": 4,
  "year_i": 0,
  "kind_i": 0,
- "n": 3537,
- "misses": 18,
+ "n": 3798,
+ "misses": 87,
  "done_tasks": [
   "os_plovdiv",
   "os_veliko_tarnovo",
@@ -11,7 +11,7 @@
   "os_kyustendil"
  ],
  "pause_until": 0,
- "cycle_reqs": 484,
+ "cycle_reqs": 1101,
  "disc": 1,
  "blocked_runs": 0,
  "gapq": [],
