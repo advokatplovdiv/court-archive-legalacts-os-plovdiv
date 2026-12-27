@@ -14,12 +14,7 @@
  "cycle_reqs": 1064,
  "disc": 0,
  "blocked_runs": 0,
- "gapq": [
-  [
-   4,
-   2010
-  ]
- ],
+ "gapq": [],
  "gapv": 1,
  "gapstats": {
   "os_plovdiv": {
@@ -153,6 +148,13 @@
     "probed": 235,
     "found_cases": 14,
     "acts": 14
+   }
+  },
+  "rs_plovdiv": {
+   "2010": {
+    "probed": 0,
+    "found_cases": 0,
+    "acts": 0
    }
   }
  }
