@@ -2,7 +2,7 @@
  "task": 5,
  "year_i": 0,
  "kind_i": 0,
- "n": 137,
+ "n": 333,
  "misses": 0,
  "done_tasks": [
   "os_plovdiv",
@@ -11,8 +11,8 @@
   "os_kyustendil",
   "rs_plovdiv"
  ],
- "pause_until": 1798383063.244026,
- "cycle_reqs": 1400,
+ "pause_until": 0,
+ "cycle_reqs": 509,
  "disc": 1,
  "blocked_runs": 0,
  "gapq": [],
