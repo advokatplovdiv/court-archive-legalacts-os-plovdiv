@@ -1,9 +1,9 @@
 {
  "task": 5,
  "year_i": 3,
- "kind_i": 0,
- "n": 197,
- "misses": 0,
+ "kind_i": 1,
+ "n": 40,
+ "misses": 15,
  "done_tasks": [
   "os_plovdiv",
   "os_veliko_tarnovo",
@@ -11,8 +11,8 @@
   "os_kyustendil",
   "rs_plovdiv"
  ],
- "pause_until": 1798413341.3419611,
- "cycle_reqs": 1400,
+ "pause_until": 0,
+ "cycle_reqs": 488,
  "disc": 1,
  "blocked_runs": 0,
  "gapq": [],
