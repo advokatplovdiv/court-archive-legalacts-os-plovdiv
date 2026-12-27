@@ -1,18 +1,19 @@
 {
- "task": 4,
- "year_i": 1,
+ "task": 5,
+ "year_i": 0,
  "kind_i": 0,
- "n": 1,
+ "n": 137,
  "misses": 0,
  "done_tasks": [
   "os_plovdiv",
   "os_veliko_tarnovo",
   "os_blagoevgrad",
-  "os_kyustendil"
+  "os_kyustendil",
+  "rs_plovdiv"
  ],
- "pause_until": 0,
- "cycle_reqs": 1064,
- "disc": 0,
+ "pause_until": 1798383063.244026,
+ "cycle_reqs": 1400,
+ "disc": 1,
  "blocked_runs": 0,
  "gapq": [],
  "gapv": 1,

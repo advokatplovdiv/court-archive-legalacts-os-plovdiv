@@ -1,6 +1,6 @@
 {
  "repo": "advokatplovdiv/court-archive-legalacts-os-plovdiv",
- "updated": "2026-12-27 14:26 UTC",
+ "updated": "2026-12-27 14:44 UTC",
  "tasks": [
   {
    "court": "os_plovdiv",
@@ -47,7 +47,7 @@
    "label": "РС Пловдив",
    "phase": 1,
    "years": "2010-2010",
-   "state": "върви",
+   "state": "готово",
    "at": "",
    "decisions": 2677,
    "other": 175
@@ -57,10 +57,10 @@
    "label": "ОС Разград",
    "phase": 2,
    "years": "2014-2010",
-   "state": "чака",
-   "at": "",
-   "decisions": 0,
-   "other": 0
+   "state": "върви",
+   "at": "2014 вид 05 № 137",
+   "decisions": 59,
+   "other": 23
   },
   {
    "court": "adms_pleven",
