@@ -12,15 +12,10 @@
   "rs_plovdiv"
  ],
  "pause_until": 0,
- "cycle_reqs": 162,
+ "cycle_reqs": 479,
  "disc": 0,
  "blocked_runs": 0,
- "gapq": [
-  [
-   5,
-   2013
-  ]
- ],
+ "gapq": [],
  "gapv": 1,
  "gapstats": {
   "os_plovdiv": {
@@ -168,6 +163,11 @@
     "probed": 95,
     "found_cases": 8,
     "acts": 8
+   },
+   "2013": {
+    "probed": 106,
+    "found_cases": 1,
+    "acts": 1
    }
   }
  }
