@@ -16,12 +16,7 @@
  "cycle_reqs": 1395,
  "disc": 0,
  "blocked_runs": 0,
- "gapq": [
-  [
-   6,
-   2014
-  ]
- ],
+ "gapq": [],
  "gapv": 1,
  "gapstats": {
   "os_plovdiv": {
@@ -189,6 +184,13 @@
     "probed": 164,
     "found_cases": 4,
     "acts": 4
+   }
+  },
+  "adms_pleven": {
+   "2014": {
+    "probed": 0,
+    "found_cases": 0,
+    "acts": 0
    }
   }
  }
