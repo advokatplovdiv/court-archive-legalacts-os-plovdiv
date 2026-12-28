@@ -1,6 +1,6 @@
 {
  "repo": "advokatplovdiv/court-archive-legalacts-os-plovdiv",
- "updated": "2026-12-28 23:01 UTC",
+ "updated": "2026-12-28 23:15 UTC",
  "tasks": [
   {
    "court": "os_plovdiv",
@@ -68,9 +68,9 @@
    "phase": 2,
    "years": "2014-2010",
    "state": "върви",
-   "at": "2011 вид 07 № 226",
-   "decisions": 1959,
-   "other": 712
+   "at": "2011 вид 07 № 323",
+   "decisions": 1966,
+   "other": 714
   },
   {
    "court": "adms_montana",
