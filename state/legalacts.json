@@ -1,8 +1,8 @@
 {
  "task": 6,
  "year_i": 0,
- "kind_i": 0,
- "n": 891,
+ "kind_i": 1,
+ "n": 1,
  "misses": 0,
  "done_tasks": [
   "os_plovdiv",
@@ -13,8 +13,8 @@
   "os_razgrad"
  ],
  "pause_until": 0,
- "cycle_reqs": 432,
- "disc": 1,
+ "cycle_reqs": 1218,
+ "disc": 0,
  "blocked_runs": 0,
  "gapq": [],
  "gapv": 1,
