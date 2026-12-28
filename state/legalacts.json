@@ -11,8 +11,8 @@
   "os_kyustendil",
   "rs_plovdiv"
  ],
- "pause_until": 0,
- "cycle_reqs": 1386,
+ "pause_until": 1798434756.8920941,
+ "cycle_reqs": 1400,
  "disc": 0,
  "blocked_runs": 0,
  "gapq": [
@@ -185,9 +185,9 @@
     "acts": 11
    },
    "2010": {
-    "probed": 157,
-    "found_cases": 2,
-    "acts": 2
+    "probed": 163,
+    "found_cases": 4,
+    "acts": 4
    }
   }
  },
@@ -849,5 +849,5 @@
    97
   ]
  ],
- "gi": 157
+ "gi": 163
 }
