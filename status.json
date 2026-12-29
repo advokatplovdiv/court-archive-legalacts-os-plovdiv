@@ -1,6 +1,6 @@
 {
  "repo": "advokatplovdiv/court-archive-legalacts-os-plovdiv",
- "updated": "2026-12-29 07:11 UTC",
+ "updated": "2026-12-29 07:24 UTC",
  "tasks": [
   {
    "court": "os_plovdiv",
@@ -67,7 +67,7 @@
    "label": "АдмС Плевен",
    "phase": 2,
    "years": "2014-2010",
-   "state": "върви",
+   "state": "готово",
    "at": "",
    "decisions": 2270,
    "other": 860
@@ -77,10 +77,10 @@
    "label": "АдмС Монтана",
    "phase": 2,
    "years": "2014-2010",
-   "state": "чака",
-   "at": "",
-   "decisions": 0,
-   "other": 0
+   "state": "върви",
+   "at": "2014 вид 07 № 89",
+   "decisions": 20,
+   "other": 9
   },
   {
    "court": "adms_vratsa",
