@@ -1,6 +1,6 @@
 {
  "repo": "advokatplovdiv/court-archive-legalacts-os-plovdiv",
- "updated": "2026-12-29 13:20 UTC",
+ "updated": "2026-12-29 13:50 UTC",
  "tasks": [
   {
    "court": "os_plovdiv",
@@ -78,9 +78,9 @@
    "phase": 2,
    "years": "2014-2010",
    "state": "върви",
-   "at": "2013 вид 07 № 765",
-   "decisions": 643,
-   "other": 291
+   "at": "2013 вид 06 № 149",
+   "decisions": 737,
+   "other": 297
   },
   {
    "court": "adms_vratsa",
