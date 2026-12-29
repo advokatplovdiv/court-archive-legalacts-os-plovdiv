@@ -13,7 +13,7 @@
   "os_razgrad"
  ],
  "pause_until": 0,
- "cycle_reqs": 1050,
+ "cycle_reqs": 1162,
  "disc": 0,
  "blocked_runs": 0,
  "gapq": [],
@@ -213,5 +213,12 @@
     "acts": 0
    }
   }
- }
+ },
+ "vlist": [
+  [
+   2010,
+   "06"
+  ]
+ ],
+ "vi": 1
 }
