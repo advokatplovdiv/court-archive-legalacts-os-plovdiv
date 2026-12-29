@@ -14,7 +14,7 @@
   "adms_pleven"
  ],
  "pause_until": 0,
- "cycle_reqs": 644,
+ "cycle_reqs": 756,
  "disc": 0,
  "blocked_runs": 0,
  "gapq": [],
@@ -241,5 +241,12 @@
     "acts": 0
    }
   }
- }
+ },
+ "vlist": [
+  [
+   2010,
+   "06"
+  ]
+ ],
+ "vi": 1
 }
