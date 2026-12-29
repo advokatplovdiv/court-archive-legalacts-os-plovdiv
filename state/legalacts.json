@@ -2,7 +2,7 @@
  "task": 7,
  "year_i": 2,
  "kind_i": 0,
- "n": 256,
+ "n": 427,
  "misses": 0,
  "done_tasks": [
   "os_plovdiv",
@@ -14,7 +14,7 @@
   "adms_pleven"
  ],
  "pause_until": 0,
- "cycle_reqs": 418,
+ "cycle_reqs": 982,
  "disc": 1,
  "blocked_runs": 0,
  "gapq": [],
