@@ -1,9 +1,9 @@
 {
- "task": 7,
- "year_i": 5,
+ "task": 8,
+ "year_i": 0,
  "kind_i": 0,
- "n": 1,
- "misses": 0,
+ "n": 188,
+ "misses": 12,
  "done_tasks": [
   "os_plovdiv",
   "os_veliko_tarnovo",
@@ -11,11 +11,12 @@
   "os_kyustendil",
   "rs_plovdiv",
   "os_razgrad",
-  "adms_pleven"
+  "adms_pleven",
+  "adms_montana"
  ],
  "pause_until": 0,
- "cycle_reqs": 756,
- "disc": 0,
+ "cycle_reqs": 1319,
+ "disc": 1,
  "blocked_runs": 0,
  "gapq": [],
  "gapv": 1,
@@ -241,12 +242,5 @@
     "acts": 0
    }
   }
- },
- "vlist": [
-  [
-   2010,
-   "06"
-  ]
- ],
- "vi": 1
+ }
 }
