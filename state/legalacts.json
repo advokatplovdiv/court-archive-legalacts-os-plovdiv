@@ -15,7 +15,7 @@
   "adms_montana"
  ],
  "pause_until": 0,
- "cycle_reqs": 783,
+ "cycle_reqs": 1007,
  "disc": 0,
  "blocked_runs": 0,
  "gapq": [],
@@ -269,5 +269,16 @@
     "acts": 0
    }
   }
- }
+ },
+ "vlist": [
+  [
+   2010,
+   "07"
+  ],
+  [
+   2010,
+   "06"
+  ]
+ ],
+ "vi": 2
 }
