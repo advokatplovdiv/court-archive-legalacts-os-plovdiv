@@ -2,8 +2,8 @@
  "task": 8,
  "year_i": 1,
  "kind_i": 0,
- "n": 1,
- "misses": 0,
+ "n": 157,
+ "misses": 2,
  "done_tasks": [
   "os_plovdiv",
   "os_veliko_tarnovo",
@@ -15,8 +15,8 @@
   "adms_montana"
  ],
  "pause_until": 0,
- "cycle_reqs": 595,
- "disc": 0,
+ "cycle_reqs": 1142,
+ "disc": 1,
  "blocked_runs": 0,
  "gapq": [],
  "gapv": 1,
