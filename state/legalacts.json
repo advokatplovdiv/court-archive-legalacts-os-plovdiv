@@ -1,6 +1,6 @@
 {
- "task": 9,
- "year_i": 5,
+ "task": 10,
+ "year_i": 0,
  "kind_i": 0,
  "n": 1,
  "misses": 0,
@@ -13,7 +13,8 @@
   "os_razgrad",
   "adms_pleven",
   "adms_montana",
-  "adms_vratsa"
+  "adms_vratsa",
+  "adms_ruse"
  ],
  "pause_until": 0,
  "cycle_reqs": 1037,
@@ -297,16 +298,5 @@
     "acts": 0
    }
   }
- },
- "vlist": [
-  [
-   2010,
-   "07"
-  ],
-  [
-   2010,
-   "06"
-  ]
- ],
- "vi": 2
+ }
 }
