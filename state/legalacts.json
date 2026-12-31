@@ -2,7 +2,7 @@
  "task": 9,
  "year_i": 2,
  "kind_i": 1,
- "n": 1,
+ "n": 501,
  "misses": 0,
  "done_tasks": [
   "os_plovdiv",
@@ -15,9 +15,9 @@
   "adms_montana",
   "adms_vratsa"
  ],
- "pause_until": 0,
- "cycle_reqs": 1039,
- "disc": 0,
+ "pause_until": 1798675786.7573185,
+ "cycle_reqs": 1400,
+ "disc": 1,
  "blocked_runs": 0,
  "gapq": [],
  "gapv": 1,
