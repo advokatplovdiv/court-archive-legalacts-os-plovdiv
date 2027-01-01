@@ -1,6 +1,6 @@
 {
- "task": 11,
- "year_i": 10,
+ "task": 12,
+ "year_i": 1,
  "kind_i": 0,
  "n": 1,
  "misses": 0,
@@ -15,13 +15,19 @@
   "adms_montana",
   "adms_vratsa",
   "adms_ruse",
-  "os_plovdiv"
+  "os_plovdiv",
+  "as_plovdiv"
  ],
  "pause_until": 0,
- "cycle_reqs": 908,
+ "cycle_reqs": 1132,
  "disc": 0,
  "blocked_runs": 0,
- "gapq": [],
+ "gapq": [
+  [
+   12,
+   2009
+  ]
+ ],
  "gapv": 1,
  "gapstats": {
   "os_plovdiv": {
@@ -337,12 +343,5 @@
    }
   }
  },
- "empty_run": 2,
- "vlist": [
-  [
-   2009,
-   "09"
-  ]
- ],
- "vi": 1
+ "empty_run": 0
 }
