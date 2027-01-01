@@ -20,12 +20,7 @@
  "cycle_reqs": 1151,
  "disc": 0,
  "blocked_runs": 0,
- "gapq": [
-  [
-   10,
-   2006
-  ]
- ],
+ "gapq": [],
  "gapv": 1,
  "gapstats": {
   "os_plovdiv": {
@@ -90,6 +85,11 @@
     "acts": 12
    },
    "2007": {
+    "probed": 0,
+    "found_cases": 0,
+    "acts": 0
+   },
+   "2006": {
     "probed": 0,
     "found_cases": 0,
     "acts": 0
