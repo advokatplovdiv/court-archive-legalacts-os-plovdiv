@@ -1,8 +1,8 @@
 {
- "task": 12,
- "year_i": 2,
+ "task": 13,
+ "year_i": 0,
  "kind_i": 0,
- "n": 1,
+ "n": 14,
  "misses": 0,
  "done_tasks": [
   "os_plovdiv",
@@ -16,11 +16,12 @@
   "adms_vratsa",
   "adms_ruse",
   "os_plovdiv",
-  "as_plovdiv"
+  "as_plovdiv",
+  "adms_plovdiv"
  ],
- "pause_until": 0,
- "cycle_reqs": 1356,
- "disc": 0,
+ "pause_until": 1798826003.8735619,
+ "cycle_reqs": 1400,
+ "disc": 1,
  "blocked_runs": 0,
  "gapq": [],
  "gapv": 1,
@@ -350,5 +351,5 @@
    }
   }
  },
- "empty_run": 1
+ "empty_run": 0
 }
