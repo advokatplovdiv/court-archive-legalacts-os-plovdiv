@@ -20,12 +20,7 @@
  "cycle_reqs": 815,
  "disc": 0,
  "blocked_runs": 0,
- "gapq": [
-  [
-   10,
-   2007
-  ]
- ],
+ "gapq": [],
  "gapv": 1,
  "gapstats": {
   "os_plovdiv": {
@@ -88,6 +83,11 @@
     "probed": 288,
     "found_cases": 12,
     "acts": 12
+   },
+   "2007": {
+    "probed": 0,
+    "found_cases": 0,
+    "acts": 0
    }
   },
   "os_veliko_tarnovo": {
