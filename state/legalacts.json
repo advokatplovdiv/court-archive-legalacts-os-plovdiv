@@ -1,6 +1,6 @@
 {
  "task": 11,
- "year_i": 3,
+ "year_i": 10,
  "kind_i": 0,
  "n": 1,
  "misses": 0,
@@ -18,7 +18,7 @@
   "os_plovdiv"
  ],
  "pause_until": 0,
- "cycle_reqs": 796,
+ "cycle_reqs": 908,
  "disc": 0,
  "blocked_runs": 0,
  "gapq": [],
@@ -337,5 +337,12 @@
    }
   }
  },
- "empty_run": 1
+ "empty_run": 2,
+ "vlist": [
+  [
+   2009,
+   "09"
+  ]
+ ],
+ "vi": 1
 }
