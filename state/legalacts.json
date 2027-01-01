@@ -17,7 +17,7 @@
   "adms_ruse"
  ],
  "pause_until": 0,
- "cycle_reqs": 418,
+ "cycle_reqs": 974,
  "disc": 0,
  "blocked_runs": 0,
  "gapq": [
@@ -80,9 +80,9 @@
     "acts": 101
    },
    "2009": {
-    "probed": 471,
-    "found_cases": 17,
-    "acts": 17
+    "probed": 655,
+    "found_cases": 28,
+    "acts": 28
    }
   },
   "os_veliko_tarnovo": {
@@ -2987,5 +2987,5 @@
    909
   ]
  ],
- "gi": 471
+ "gi": 655
 }
