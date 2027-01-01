@@ -16,8 +16,8 @@
   "adms_vratsa",
   "adms_ruse"
  ],
- "pause_until": 0,
- "cycle_reqs": 1356,
+ "pause_until": 1798792978.8543184,
+ "cycle_reqs": 1400,
  "disc": 0,
  "blocked_runs": 0,
  "gapq": [
@@ -80,9 +80,9 @@
     "acts": 101
    },
    "2009": {
-    "probed": 318,
-    "found_cases": 6,
-    "acts": 6
+    "probed": 330,
+    "found_cases": 8,
+    "acts": 8
    }
   },
   "os_veliko_tarnovo": {
@@ -2987,5 +2987,5 @@
    909
   ]
  ],
- "gi": 318
+ "gi": 330
 }
