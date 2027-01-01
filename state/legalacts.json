@@ -1,9 +1,9 @@
 {
  "task": 11,
- "year_i": 0,
+ "year_i": 1,
  "kind_i": 0,
- "n": 26,
- "misses": 25,
+ "n": 1,
+ "misses": 0,
  "done_tasks": [
   "os_plovdiv",
   "os_veliko_tarnovo",
@@ -17,11 +17,16 @@
   "adms_ruse",
   "os_plovdiv"
  ],
- "pause_until": 1798820621.4485662,
- "cycle_reqs": 1400,
- "disc": 1,
+ "pause_until": 0,
+ "cycle_reqs": 348,
+ "disc": 0,
  "blocked_runs": 0,
- "gapq": [],
+ "gapq": [
+  [
+   11,
+   2009
+  ]
+ ],
  "gapv": 1,
  "gapstats": {
   "os_plovdiv": {
