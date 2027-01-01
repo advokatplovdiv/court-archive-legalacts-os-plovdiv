@@ -17,15 +17,10 @@
   "adms_ruse"
  ],
  "pause_until": 0,
- "cycle_reqs": 495,
+ "cycle_reqs": 1323,
  "disc": 0,
  "blocked_runs": 0,
- "gapq": [
-  [
-   10,
-   2008
-  ]
- ],
+ "gapq": [],
  "gapv": 1,
  "gapstats": {
   "os_plovdiv": {
@@ -85,7 +80,7 @@
     "acts": 30
    },
    "2008": {
-    "probed": 288,
+    "probed": 564,
     "found_cases": 12,
     "acts": 12
    },
