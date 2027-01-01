@@ -1,6 +1,6 @@
 {
  "repo": "advokatplovdiv/court-archive-legalacts-os-plovdiv",
- "updated": "2027-01-01 04:05 UTC",
+ "updated": "2027-01-01 04:37 UTC",
  "tasks": [
   {
    "court": "os_plovdiv",
@@ -10,8 +10,8 @@
    "state": "готово",
    "at": "",
    "from": "",
-   "decisions": 23285,
-   "other": 13628
+   "decisions": 23298,
+   "other": 13629
   },
   {
    "court": "os_veliko_tarnovo",
@@ -118,10 +118,10 @@
    "phase": 3,
    "years": "2009-2000",
    "state": "върви",
-   "at": "2009 вид 05 № 559",
+   "at": "2009 вид 09 № 1",
    "from": "",
-   "decisions": 23285,
-   "other": 13628
+   "decisions": 23298,
+   "other": 13629
   },
   {
    "court": "as_plovdiv",
