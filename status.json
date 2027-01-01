@@ -1,6 +1,6 @@
 {
  "repo": "advokatplovdiv/court-archive-legalacts-os-plovdiv",
- "updated": "2026-12-31 22:37 UTC",
+ "updated": "2027-01-01 04:05 UTC",
  "tasks": [
   {
    "court": "os_plovdiv",
@@ -9,7 +9,8 @@
    "years": "2019-2010",
    "state": "готово",
    "at": "",
-   "decisions": 23275,
+   "from": "",
+   "decisions": 23285,
    "other": 13628
   },
   {
@@ -19,6 +20,7 @@
    "years": "2014-2010",
    "state": "готово",
    "at": "",
+   "from": "",
    "decisions": 4036,
    "other": 1561
   },
@@ -29,6 +31,7 @@
    "years": "2014-2010",
    "state": "готово",
    "at": "",
+   "from": "",
    "decisions": 2817,
    "other": 4611
   },
@@ -39,6 +42,7 @@
    "years": "2014-2010",
    "state": "готово",
    "at": "",
+   "from": "",
    "decisions": 2430,
    "other": 1747
   },
@@ -49,6 +53,7 @@
    "years": "2010-2010",
    "state": "готово",
    "at": "",
+   "from": "",
    "decisions": 2677,
    "other": 175
   },
@@ -59,6 +64,7 @@
    "years": "2014-2010",
    "state": "готово",
    "at": "",
+   "from": "",
    "decisions": 1141,
    "other": 688
   },
@@ -69,6 +75,7 @@
    "years": "2014-2010",
    "state": "готово",
    "at": "",
+   "from": "",
    "decisions": 2270,
    "other": 860
   },
@@ -79,6 +86,7 @@
    "years": "2014-2010",
    "state": "готово",
    "at": "",
+   "from": "",
    "decisions": 1844,
    "other": 558
   },
@@ -89,6 +97,7 @@
    "years": "2014-2010",
    "state": "готово",
    "at": "",
+   "from": "",
    "decisions": 1674,
    "other": 822
   },
@@ -99,8 +108,53 @@
    "years": "2014-2010",
    "state": "готово",
    "at": "",
+   "from": "",
    "decisions": 1467,
    "other": 664
+  },
+  {
+   "court": "os_plovdiv",
+   "label": "ОС Пловдив",
+   "phase": 3,
+   "years": "2009-2000",
+   "state": "върви",
+   "at": "2009 вид 05 № 559",
+   "from": "",
+   "decisions": 23285,
+   "other": 13628
+  },
+  {
+   "court": "as_plovdiv",
+   "label": "АС Пловдив",
+   "phase": 3,
+   "years": "2009-2000",
+   "state": "чака",
+   "at": "",
+   "from": "",
+   "decisions": 0,
+   "other": 0
+  },
+  {
+   "court": "adms_plovdiv",
+   "label": "АдмС Пловдив",
+   "phase": 3,
+   "years": "2009-2007",
+   "state": "чака",
+   "at": "",
+   "from": "",
+   "decisions": 0,
+   "other": 0
+  },
+  {
+   "court": "rs_plovdiv",
+   "label": "РС Пловдив",
+   "phase": 3,
+   "years": "2009-2000",
+   "state": "чака",
+   "at": "",
+   "from": "",
+   "decisions": 2677,
+   "other": 175
   }
  ]
 }
