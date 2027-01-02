@@ -1,6 +1,6 @@
 {
  "repo": "advokatplovdiv/court-archive-legalacts-os-plovdiv",
- "updated": "2027-01-02 00:47 UTC",
+ "updated": "2027-01-02 02:20 UTC",
  "tasks": [
   {
    "court": "os_plovdiv",
@@ -155,6 +155,28 @@
    "from": "",
    "decisions": 2973,
    "other": 177
+  },
+  {
+   "court": "rs_berkovitsa",
+   "label": "РС Берковица",
+   "phase": 2,
+   "years": "2014-2010",
+   "state": "върви",
+   "at": "2014 вид 01 № 177",
+   "from": "w2",
+   "decisions": 35,
+   "other": 0
+  },
+  {
+   "court": "rs_belogradchik",
+   "label": "РС Белоградчик",
+   "phase": 2,
+   "years": "2014-2010",
+   "state": "чака",
+   "at": "",
+   "from": "w2",
+   "decisions": 0,
+   "other": 0
   }
  ]
 }
