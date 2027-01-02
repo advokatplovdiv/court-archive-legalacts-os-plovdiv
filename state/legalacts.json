@@ -1,6 +1,6 @@
 {
  "task": 13,
- "year_i": 2,
+ "year_i": 3,
  "kind_i": 0,
  "n": 1,
  "misses": 0,
@@ -20,10 +20,15 @@
   "adms_plovdiv"
  ],
  "pause_until": 0,
- "cycle_reqs": 752,
+ "cycle_reqs": 976,
  "disc": 0,
  "blocked_runs": 0,
- "gapq": [],
+ "gapq": [
+  [
+   13,
+   2007
+  ]
+ ],
  "gapv": 1,
  "gapstats": {
   "os_plovdiv": {
@@ -361,5 +366,5 @@
    }
   }
  },
- "empty_run": 0
+ "empty_run": 1
 }
