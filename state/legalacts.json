@@ -1,6 +1,6 @@
 {
- "task": 13,
- "year_i": 3,
+ "task": 14,
+ "year_i": 0,
  "kind_i": 0,
  "n": 1,
  "misses": 0,
@@ -17,7 +17,8 @@
   "adms_ruse",
   "os_plovdiv",
   "as_plovdiv",
-  "adms_plovdiv"
+  "adms_plovdiv",
+  "rs_plovdiv"
  ],
  "pause_until": 0,
  "cycle_reqs": 976,
@@ -366,5 +367,5 @@
    }
   }
  },
- "empty_run": 1
+ "empty_run": 0
 }
