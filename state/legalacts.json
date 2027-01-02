@@ -24,12 +24,7 @@
  "cycle_reqs": 114,
  "disc": 0,
  "blocked_runs": 0,
- "gapq": [
-  [
-   14,
-   2013
-  ]
- ],
+ "gapq": [],
  "gapv": 1,
  "gapstats": {
   "os_plovdiv": {
@@ -373,6 +368,11 @@
   },
   "rs_berkovitsa": {
    "2014": {
+    "probed": 0,
+    "found_cases": 0,
+    "acts": 0
+   },
+   "2013": {
     "probed": 0,
     "found_cases": 0,
     "acts": 0
